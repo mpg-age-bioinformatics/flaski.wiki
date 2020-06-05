@@ -1,5 +1,3 @@
-# DAVID
-
 ### Registration:
 
 Users need to register with DAVID [here](https://david.ncifcrf.gov/webservice/register.htm). Please be aware that you will not receive any confirmation email.

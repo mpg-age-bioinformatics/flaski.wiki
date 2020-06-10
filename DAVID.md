@@ -6,7 +6,7 @@ Users need to register with DAVID [here](https://david.ncifcrf.gov/webservice/re
 
 ### DAVID API Limitations
 
-Currently gene symbols are not working. Please use ENSEMBL gene ids. 
+Currently gene symbols are not working and therefore gene names are matched to Ensembl Gene ids.
 
 ***
 
@@ -35,4 +35,3 @@ https://www.youtube.com/watch?v=VyE1g1E6dU8
 ### Citing
 
 Please check the DAVID website - [https://david.ncifcrf.gov](https://david.ncifcrf.gov).
-

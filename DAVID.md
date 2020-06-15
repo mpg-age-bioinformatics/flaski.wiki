@@ -34,4 +34,15 @@ https://www.youtube.com/watch?v=VyE1g1E6dU8
 
 ### Citing
 
-Please check the DAVID website - [https://david.ncifcrf.gov](https://david.ncifcrf.gov).
+When using DAVID through Flaski you should consider citing [DAVID web services](https://david.ncifcrf.gov/content.jsp?file=WS.html) as well as [DAVID itself](https://david.ncifcrf.gov/content.jsp?file=citation.htm).
+
+DAVID web services:
+
+Xiaoli Jiao, Brad T. Sherman, Da Wei Huang, Robert Stephens, Michael W. Baseler, H. Clifford Lane, Richard A. Lempicki
+DAVID-WS: A Stateful Web Service to Facilitate Gene/Protein List Analysis Bioinformatics 2012 doi:10.1093/bioinformatics/bts251
+
+DAVID:
+
+Huang DW, Sherman BT, Lempicki RA. Systematic and integrative analysis of large gene lists using DAVID Bioinformatics Resources. Nature Protoc. 2009;4(1):44-57. 
+
+Huang DW, Sherman BT, Lempicki RA. Bioinformatics enrichment tools: paths toward the comprehensive functional analysis of large gene lists. Nucleic Acids Res. 2009;37(1):1-13.  [PubMed] 

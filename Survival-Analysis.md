@@ -1,6 +1,6 @@
 # Survival Analysis
 
-#### Survival Analysis Table
+### Survival Analysis Table
 
 - **time:** Time of event/death
 - **at_risk:** Number of people remaining in the study
@@ -14,7 +14,7 @@
 
 The Survival Analysis Table is the concatenation of each of the above variables for all the different conditions.
 
-#### Cox Proportional Hazard Table
+### Cox Proportional Hazard Table
 
 The Cox Proportional Hazard takes into account how covariates affect the survival probability function.
 

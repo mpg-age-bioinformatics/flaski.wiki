@@ -16,3 +16,25 @@ The Survival Analysis Table is the concatenation of each of the above variables 
 
 #### Cox Proportional Hazard Table
 
+The Cox Proportional Hazard takes into account how covariates affect the survival probability function.
+
+- **partial log-likelihood:** log likelihood of the fitted coefficients. Measures the goodness of fit of the model
+- **Concordance:** Evaluates the predictions made by the CPH model
+- **Partial AIC:** AIC value at the fitted coefficients. AIC estimates the quality of each model, relative to each of the other models
+- **log-likelihood ratio test:** Measures the goodness of fit for a model
+- **log rank test:** Compares different survival distributions
+
+The bottom table shows the results of the fitted model. 
+
+- **coef:** Coefficient value fitted to the covariate
+- **exp(coef):** Hazard ratio for the covariate
+- **se(coef):**	Standard deviation of the coefficient
+- **coef lower 95%:** Lower limit for the confidence interval of the covariate coefficient
+- **coef upper 95%:** Upper limit for the confidence interval of the covariate coefficient
+- **exp(coef) lower 95%:** Lower limit for the confidence interval of the covariate hazard ratio
+- **exp(coef) upper 95%:** Upper limit for the confidence interval of the covariate hazard ratio
+- **z:** Z-score
+- **p:** p value
+
+More information and explanations can be found [here](https://lifelines.readthedocs.io/en/latest/index.html)
+

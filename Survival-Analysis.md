@@ -18,11 +18,11 @@ The Survival Analysis Table is the concatenation of each of the above variables 
 
 The Cox Proportional Hazard takes into account how covariates affect the survival probability function.
 
-- **partial log-likelihood:** log likelihood of the fitted coefficients. Measures the goodness of fit of the model
-- **Concordance:** Evaluates the predictions made by the CPH model
-- **Partial AIC:** AIC value at the fitted coefficients. AIC estimates the quality of each model, relative to each of the other models
-- **log-likelihood ratio test:** Measures the goodness of fit for a model
-- **log rank test:** Compares different survival distributions
+- **partial log-likelihood:** log likelihood of the fitted coefficients. The higher the value, the better the model.
+- **Concordance:** Evaluates the predictions made by the CPH model. A higher value represents better predictions from the model and vice versa.
+- **Partial AIC:** AIC value at the fitted coefficients. AIC estimates the quality of each model, relative to each of the other models. A good model is the one that has minimum AIC among all the other models.
+- **log-likelihood ratio test:** Measures the goodness of fit for a model. Compares the model to the trivial model of no covariates. Higher value represents a better fitted model. Value between **-inf** to **inf**
+- **log rank test:** Compares different survival distributions. Thus a **P.value(log rank test) < 0.05** indicates a significant difference between the different population survival curves
 
 The bottom table shows the results of the fitted model. 
 

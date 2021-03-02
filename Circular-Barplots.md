@@ -1,5 +1,16 @@
 ### Plot Arguments
 
+#### Plot Arguments
+- Barmode : One of `group`, `overlay` or `relative`. In `relative` mode, bars are stacked above zero for positive values and below zero for negative values. In `overlay` mode, bars are drawn on top of one another. In `group` mode, bars are placed beside each other.
+- Bar Normalization : One of `fraction` or `percent`. If `fraction`, the value of each bar is divided by the sum of all values at that location coordinate. `percent` is the same but multiplied by 100 to show percentages. `None` will stack up all values at each location coordinate.
+- Plot start direction : One of `counterclockwise` or `clockwise`. Sets the direction in which increasing values of the angular axis are drawn.
+- Plot start angle : Sets start angle for the angular axis, with 0 being due east and 90 being due north.
+- Plot font size : Sets the font size for axis labels
+- Polar bargap : Gap between bars
+- Polar background color : Background color of the plot inside the main circle
+- Central circle size : Size of innermost circle
+- Paper background color : Background color of the plot outside the main circle
+
 #### Angular Axis Arguments
 - Angular line represents the outermost circle line
 - Angular tick labels represent the labels for each bar
